@@ -1,3 +1,5 @@
+[[media/images/hand-icon1.png]]
+
 # Welcome to AssistMe Wiki!
 
 ## About
