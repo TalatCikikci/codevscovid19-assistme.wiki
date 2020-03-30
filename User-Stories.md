@@ -7,8 +7,8 @@
 
 Landing Page,
 
-given a Display health and protection reminder should be shown when GS/anonymous wants to use app then show in related pages health warnings
-Given an Anonymous wants to use assistme when they are selecting user type then Anonymous should be redirected to right page.(check T)
+Given a Display health and protection reminder should be shown when GS/anonymous wants to use app then show in related pages health warnings
+Given an Anonymous wants to use assistme when they are selecting user type then Anonymous should be redirected to right page.
 Given an user wants to use assistme when they are picking user type then user should she right description.
 Given an GoodSamaritan wants to use assistme when they are selecting user type then Anonymous should be redirected to right page.
 
@@ -63,7 +63,7 @@ given a good samaritan wants acccept request when at details page then good sama
 
 Provider Request Details Accepted
 
-given a good samaritan wants check item list that they acquired when at details page then good samaritan be able to check with got it checkbox.
-given a good samaritan wants to complete task when at details page then good samaritan be able to finish request by task complete button.
-given a good samaritan wants to cancel task when at details page then good samaritan be able to ask for cancelation.
+Given a good samaritan wants check item list that they acquired when at details page then good samaritan be able to check with got it checkbox.
+Given a good samaritan wants to complete task when at details page then good samaritan be able to finish request by task complete button.
+Given a good samaritan wants to cancel task when at details page then good samaritan be able to ask for cancelation.
  
