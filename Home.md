@@ -26,6 +26,7 @@ In another terminal, navigate to the root folder of the repository and run the f
 `python manage.py makemigrations`  
 `python manage.py migrate`  
 `python manage.py runserver`
+and keep the terminal open. 
 
 Your development environment should be up and running now.
 
