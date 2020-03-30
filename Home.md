@@ -7,5 +7,6 @@ AssistMe is a platform aiming to connect the people in need with people who can 
 
 Our goal is to deliver a product that is highly usable by people of all technical capabilities, and is enjoyable and motivating to use by the volunteers.
 
+## [Mockups](https://github.com/TalatCikikci/codevscovid19-assistme/wiki/Mocukps)
 ## Requirements
 ## User Stories
