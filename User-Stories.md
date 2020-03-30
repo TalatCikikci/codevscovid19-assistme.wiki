@@ -10,7 +10,7 @@
 Given a Display health and protection reminder should be shown when GS/anonymous wants to use app then show in related pages health warnings.  
 Given an Anonymous wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
 Given an user wants to use AssistMe when they are picking user type then user should she right description.  
-Given an Good Samaritan wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
+Given a good samaritan wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
 
 **Requester/Anonymous Main:**
 
