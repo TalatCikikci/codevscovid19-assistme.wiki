@@ -9,4 +9,4 @@ Our goal is to deliver a product that is highly usable by people of all technica
 
 ## [Mockups](https://github.com/TalatCikikci/codevscovid19-assistme/wiki/Mocukps)
 ## Requirements
-## User Stories
+## [User Stories](https://github.com/TalatCikikci/codevscovid19-assistme/wiki/User-Stories)
