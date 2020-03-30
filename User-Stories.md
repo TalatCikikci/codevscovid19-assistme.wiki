@@ -10,7 +10,7 @@
 Given a Display health and protection reminder should be shown when GS/anonymous wants to use app then show in related pages health warnings.  
 Given an Anonymous wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
 Given an user wants to use AssistMe when they are picking user type then user should she right description.  
-Given a good samaritan wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
+Given a good Samaritan wants to use AssistMe when they are selecting user type then Anonymous should be redirected to right page.  
 
 **Requester/Anonymous Main:**
 
@@ -37,32 +37,32 @@ Given an Anonymous can rate GS/handler when they are using AssistMe then Anonymo
 
 **Provider Landing Page:**
 
-Given a good samaritan wants to create account when they are usıng AssistMe then GS redirected to register page.  
-Given a good samaritan wants to use existing account when they are using AssistMe then GS be able to login/edit/logout.  
-Given a good samaritan wants to remember password of existing account when they are using AssistMe then GS be able to go related page.  
+Given a good Samaritan wants to create account when they are usıng AssistMe then GS redirected to register page.  
+Given a good Samaritan wants to use existing account when they are using AssistMe then GS be able to login/edit/logout.  
+Given a good Samaritan wants to remember password of existing account when they are using AssistMe then GS be able to go related page.  
 
 **Provider Register Page:**
 
-Given a good samaritan wants to add information when they are creating account then GS be able to add all personal details.  
+Given a good Samaritan wants to add information when they are creating account then GS be able to add all personal details.  
 
 **Provider Profile:**
 
-Given a good samaritan wants to update account details when they are at provider Profile then good samaritan be able to update details.  
+Given a good Samaritan wants to update account details when they are at provider Profile then good samaritan be able to update details.  
 
 **Provider Main:**
 
-Given a good samaritan wants see requests when at main page then good samaritan be able to see active/accepted requests.  
-Given a good samaritan wants see request details when at main page then good samaritan be able to see details from details button.  
+Given a good Samaritan wants see requests when at main page then good samaritan be able to see active/accepted requests.  
+Given a good Samaritan wants see request details when at main page then good samaritan be able to see details from details button.  
 
 **Provider Request Details not accepted:**
 
-Given a good samaritan wants see item list when at details page then good samaritan be able to see item name and amounts of items.  
-Given a good samaritan wants see request address when at details page then good samaritan be able to see address and phone number of anonymous.  
-Given a good samaritan wants accept request when at details page then good samaritan be able to accept request by accept request button.  
+Given a good Samaritan wants see item list when at details page then good samaritan be able to see item name and amounts of items.  
+Given a good Samaritan wants see request address when at details page then good samaritan be able to see address and phone number of anonymous.  
+Given a good Samaritan wants accept request when at details page then good samaritan be able to accept request by accept request button.  
 
 **Provider Request Details Accepted:**
 
-Given a good samaritan wants check item list that they acquired when at details page then good samaritan be able to check with got it checkbox.  
-Given a good samaritan wants to complete task when at details page then good samaritan be able to finish request by task complete button.  
-Given a good samaritan wants to cancel task when at details page then good samaritan be able to ask for cancellation.  
+Given a good Samaritan wants check item list that they acquired when at details page then good samaritan be able to check with got it checkbox.  
+Given a good Samaritan wants to complete task when at details page then good samaritan be able to finish request by task complete button.  
+Given a good Samaritan wants to cancel task when at details page then good samaritan be able to ask for cancellation.  
  
