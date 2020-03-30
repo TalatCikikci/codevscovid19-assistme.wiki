@@ -37,28 +37,28 @@ Given an Anonymous can rate GS/handler when they are using assistme then Anonymo
 
 **Provider Landing Page:**
 
-given a good samaritan wants to create account when they are usıng assistme then GS redirected to register page.  
-given a good samaritan wants to use existing account when they are using assistme then GS be able to login/edi/logout.  
-given a good samaritan wants to remember password of existing account when they are using assistme then GS be able to go related page.  
+Given a good samaritan wants to create account when they are usıng assistme then GS redirected to register page.  
+Given a good samaritan wants to use existing account when they are using assistme then GS be able to login/edi/logout.  
+Given a good samaritan wants to remember password of existing account when they are using assistme then GS be able to go related page.  
 
 **Provider Register Page:**
 
-given a good samaritan wants to add information when they are creating account then GS be able to add all personal details.  
+Given a good samaritan wants to add information when they are creating account then GS be able to add all personal details.  
 
 **Provider Profile:**
 
-given a good samaritan wants to update account details when they are at provider Profile then good samaritan be able to update details.  
+Given a good samaritan wants to update account details when they are at provider Profile then good samaritan be able to update details.  
 
 **Provider Main:**
 
-given a good samaritan wants see requests when at main page then good samaritan be able to see active/accepted requests.  
-given a good samaritan wants see request details when at main page then good samaritan be able to see details from details button.  
+Given a good samaritan wants see requests when at main page then good samaritan be able to see active/accepted requests.  
+Given a good samaritan wants see request details when at main page then good samaritan be able to see details from details button.  
 
 **Provider Request Details not accepted:**
 
-given a good samaritan wants see item list when at details page then good samaritan be able to see item name and amounts of items.  
-given a good samaritan wants see request address when at details page then good samaritan be able to see address and phone number of anonymous.  
-given a good samaritan wants acccept request when at details page then good samaritan be able to accept request by accept request button.  
+Given a good samaritan wants see item list when at details page then good samaritan be able to see item name and amounts of items.  
+Given a good samaritan wants see request address when at details page then good samaritan be able to see address and phone number of anonymous.  
+Given a good samaritan wants acccept request when at details page then good samaritan be able to accept request by accept request button.  
 
 **Provider Request Details Accepted:**
 
